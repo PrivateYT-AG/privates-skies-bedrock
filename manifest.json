@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Private's Skies",
+    "description": "Changes sky and fog colors for many biomes",
+    "uuid": "d78f7805-3b6a-4103-aedf-7ec834352b6e",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Changes sky and fog colors for many biomes",
+      "uuid": "50fcd395-d4b4-4ebe-b95a-549931532d9b",
+      "version": [0, 1, 0]
+    }
+  ]
+}
